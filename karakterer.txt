@@ -1,0 +1,3 @@
+Per: 5
+Kari: 4
+Ola: 6
